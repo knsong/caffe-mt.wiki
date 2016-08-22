@@ -14,7 +14,7 @@ This layer supports parsing label for multi-task training(classification, regres
 
 ### **3.Local Convolution Layer**
 
-This layer splits input feature maps into N*N grid and performs convolution on each of the grid using unshared kernel weights.
+This layer splits input feature maps into N*N grid(even with overlap) and performs convolution on each of the grid using different kernels.
 
 ### 4.Dynamic Convolution Layer
 
