@@ -8,9 +8,9 @@ This layer supports parsing label for multi-task training(classification, regres
 
 ### **2.ChannlWiseBNLayer/EltWiseBNLayer**
     
-**a.**ChannlWiseBNLayer supports performing Batch Normalization per channel of its input feature maps, which namely will compute a mean/variance/scale/shift for the whole single channel of input feature maps.
+  **a.** ChannlWiseBNLayer supports performing Batch Normalization per channel of its input feature maps, which namely will compute a mean/variance/scale/shift for the whole single channel of input feature maps.
 
-**b.**EltWiseBNLayer supports performing Batch Normalization per element of the channel of its input feature maps, which namely will compute a mean/variance/scale/shift for every element of input feature maps.
+  **b.** EltWiseBNLayer supports performing Batch Normalization per element of the channel of its input feature maps, which namely will compute a mean/variance/scale/shift for every element of input feature maps.
 
 ### **3.Local Convolution Layer**
 
