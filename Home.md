@@ -14,7 +14,7 @@ This layer supports parsing label for multi-task training(classification, regres
 
 ### **3.Local Convolution Layer**
 
-This layer splits input feature maps into N*N grid(even with overlap) and performs convolution on each of the grid using different kernels. A related example on StackOverflow is [**here**](http://stackoverflow.com/a/39969375/6281477).
+This layer splits input feature maps into N*N grid(even with overlap) and performs convolution on each of the grid using different kernels, and then combine their results together. A related example on StackOverflow is [**here**](http://stackoverflow.com/a/39969375/6281477).
 
 ### 4.Dynamic Convolution Layer
 
