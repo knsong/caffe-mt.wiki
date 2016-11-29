@@ -18,4 +18,4 @@ This layer splits input feature maps into N*N grid(even with overlap) and perfor
 
 ### 4.Dynamic Convolution Layer
 
-Dynamic convolution means performing convolution using kernels from bottom. Details can be found [here](http://stackoverflow.com/q/38680318/6281477) and [**here**](http://www.cs.tau.ac.il/~wolf/papers/dynconv.pdf).
+Dynamic convolution means performing convolution using kernels from bottom. Details can be found [**here**](http://stackoverflow.com/q/38680318/6281477) and [**here**](http://www.cs.tau.ac.il/~wolf/papers/dynconv.pdf).
