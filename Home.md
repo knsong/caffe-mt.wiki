@@ -4,7 +4,7 @@ Features of this version of caffe includes:
 
 ### **1.MultiTaskDataLayer:**
     
-This layer supports parsing label for multi-task training(classification, regression or any of their combination) without the bother of using mutiple DataLayer instead. (Parallel training not suppoerted for this layer till now)
+This layer supports parsing label for multi-task training(classification, regression or any of their combination) without the bother of using mutiple DataLayer instead. (Parallel training not suppoerted for this layer yet)
 
 ### **2.ChannlWiseBNLayer/EltWiseBNLayer**
     
