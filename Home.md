@@ -31,7 +31,7 @@ This layer supports parsing label for multi-task training(classification, regres
         label_dimension: 1
         label_dimension: 1
       }
-}
+    }
 
 ### **2.ChannlWiseBNLayer/EltWiseBNLayer**
     
