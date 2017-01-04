@@ -4,7 +4,34 @@ Features of this version of caffe includes:
 
 ### **1.MultiTaskDataLayer:**
     
-This layer supports parsing label for multi-task training(classification, regression or any of their combination) without the bother of using mutiple DataLayer instead. (Parallel training not suppoerted for this layer yet)
+This layer supports parsing label for multi-task training(classification, regression or any of their combination) without the bother of using mutiple DataLayer instead. For example, a simple config for 3 classification tasks should be like this:
+
+    layer {
+      name: "traindata"
+      type: "MultiTaskData"
+      top: "data"
+      top: "age_label"
+      top: "gender_label"
+      top: "pose_label"
+      include {
+        phase: TRAIN
+      }
+      phase: TRAIN
+      transform_param {
+        scale: 0.00390625
+        mirror: true
+        crop_size: 60
+      }
+      data_param {
+        source: "xxx_lmdb"
+        batch_size: 60
+        backend: LMDB
+        task_num: 3
+        label_dimension: 1
+        label_dimension: 1
+        label_dimension: 1
+      }
+}
 
 ### **2.ChannlWiseBNLayer/EltWiseBNLayer**
     
