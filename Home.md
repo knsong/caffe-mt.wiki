@@ -4,7 +4,7 @@ Features of this version of caffe includes:
 
 ### **1.MultiTaskDataLayer:**
     
-This layer supports parsing label for multi-task training(classification, regression or any of their combination) without the bother of using mutiple DataLayer instead. For example, a simple config for 3 classification tasks should be like this:
+This layer supports parsing label for multi-task training(classification, regression or any of their combination) without the bother of using mutiple DataLayer instead. And the labels for the multiple tasks are stored in the field `float_data` of `Datum`. During training this layer will parse them from this field to the proper top blobs. For example, a simple config for 3 classification tasks should be like this:
 
     layer {
       name: "traindata"
