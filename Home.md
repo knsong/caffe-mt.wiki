@@ -32,7 +32,7 @@ This layer supports parsing label for multi-task training(classification, regres
         label_dimension: 1
       }
     }
-
+   Note MultiTaskDataLayer doesn't break the multi-gpu training workflow, so it is good to use when you are training cnn using this layer in multi-GPU mode supported by caffe.
 ### **2.ChannlWiseBNLayer/EltWiseBNLayer**
     
   **a.** ChannlWiseBNLayer supports performing Batch Normalization per channel of its input feature maps, which namely will compute a mean/variance/scale/shift scalar per channel of the input feature maps.
