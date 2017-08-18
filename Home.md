@@ -50,4 +50,4 @@ Dynamic convolution means performing convolution using kernels from bottom. Deta
 ### 5.Support image augumentation of motion blur on the fly
 ### 6.`MtcnnData` layer
 
-This layer can balance a number of positive and negative samples within a batch during training a mtcnn network.
+This layer can balance the number of positive and negative samples within a batch during training a mtcnn network.
